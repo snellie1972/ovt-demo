@@ -1,0 +1,11 @@
+#EXTM3U url-tvg="https://snellie1972.github.io/ovt-demo/guide.xml"
+#EXTINF:-1 tvg-id="demo.live1" tvg-name="Test Live 1" group-title="NL | Demo TV",Test Live 1
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo.live2" tvg-name="Test Live 2" group-title="NL | Demo TV",Test Live 2
+https://demo.unified-streaming.com/k8s/live/scte35.isml/.m3u8
+#EXTINF:-1 group-title="NL | Demo movies",Big Buck Bunny
+https://media.w3.org/2010/05/bunny/movie.mp4
+#EXTINF:-1 group-title="NL | Demo movies",Tears of Steel
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+#EXTINF:-1 group-title="NL | Demo movies",Sintel (trailer)
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
